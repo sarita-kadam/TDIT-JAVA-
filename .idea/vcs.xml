@@ -2,8 +2,12 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+<<<<<<< HEAD
     <mapping directory="$PROJECT_DIR$/TDIT-All-Java-Program" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-program" vcs="Git" />
+=======
+    <mapping directory="$PROJECT_DIR$/java" vcs="Git" />
+>>>>>>> d3aa7c6ec5f505b6749f3342eac6b951d7520a1b
   </component>
 </project>
