@@ -9,7 +9,7 @@
 // Q.1: why we need an object in java => To access
 
 
-package JavaBasic;
+package ClassesAndObject;
 
 public class ClassAndObject {
 

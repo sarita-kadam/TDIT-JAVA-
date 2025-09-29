@@ -1,5 +1,5 @@
 
-// Abstraction is a hide implementation deatils and show fuctionality.(it provide set of rules)
+// Abstraction is a hide implementation details and show functionality.(it provide set of rules)
 // we can achieve Abstraction using abstract classes & interface
 
 // Abstract Class = 0 to 100% abstraction.( bcz of in Abstract class have abstract method & non-abstract method)
@@ -16,10 +16,10 @@ public class WhyNeedAbstraction {
 
 abstract class WhyOfEating{
 
-    abstract void eat(); // abstract method with no body
+    abstract void eat(); // abstract method with nobody
 
      void show(){
-         System.out.println("non - abstarcat method " );
+         System.out.println("non - abstract method " );
      }
 }
 

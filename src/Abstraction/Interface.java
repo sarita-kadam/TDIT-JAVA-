@@ -1,5 +1,5 @@
 
-// Interface = refrence type , abstract 100%
+// Interface = reference type , abstract 100%
 // in Interface only method declaration not implementation code
 
 package Abstraction;
@@ -10,37 +10,32 @@ package Abstraction;
 
 
 interface AAA{
-    void test();
-    int a = 100;          // we can declare this variable public , static , final
+
+    int a = 100;// we can declare this variable public , static , final
+    abstract void test();
 }
 
-interface BBB extends AAA {
+interface BBB  {
     int add(int a,int b);
 }
 
-abstract class InterfaceRule implements BBB {
+abstract class InterfaceRule implements BBB,AAA {
 
-    @Override
-    public int add(int a, int b) {
-        return a + b;
-    }
+    public abstract void test();
 
-    @Override
-    public void test()
-    {
-        System.out.println("test method");
-    }
+    public abstract int add(int a, int b);
 }
+
+
 
  //Rule 2.	If concreate / Non – Abstract class implement one or more interfaces,
 // than its mandatory for that child class to provide method implementation of abstract method of interface.
+
 
 public class  Interface implements AAA,BBB {
 
     @Override
     public void test() {
-
-
     }
 
     @Override

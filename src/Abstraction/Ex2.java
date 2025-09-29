@@ -23,6 +23,20 @@ abstract class CCC{
 }
 
 
+class NonCreateClass extends CCC{
+
+    @Override
+    void dummy() {
+        System.out.println("Access only Default method");
+    }
+
+    static void add(){
+        System.out.println("static method can not overridden but can hide this method");
+    }
+
+    }
+
+
 public class Ex2 {
 
 

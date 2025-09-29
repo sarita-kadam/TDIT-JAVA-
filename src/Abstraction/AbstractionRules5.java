@@ -5,7 +5,7 @@ method implementation of abstract method of super class.*/
 
 
 
-abstract class CC {
+abstract class Abstractclass {
 
     void test(){
         System.out.println("Non-Abstract Method");
@@ -17,7 +17,7 @@ abstract class CC {
 
 }
 
-public  class AbstractionRules5 extends CC{
+public  class AbstractionRules5 extends Abstractclass{
 
     @Override
     void show() {

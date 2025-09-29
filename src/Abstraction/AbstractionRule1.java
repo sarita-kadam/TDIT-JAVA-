@@ -2,14 +2,6 @@ package Abstraction;
 
 //Rule1.It is not mandatory to have abstract method in abstract class.
 
-public class AbstractionRule1  {
-
-
-    public static void main(String[] args) {
-
-    }
-}
-
 
 abstract class rule1{
 
@@ -21,6 +13,14 @@ abstract class rule1{
         System.out.println("css");
     }
 
-    abstract void test();   // abstract method with no body because of abstract method does not have body
+    abstract void test(int a,String b);   // abstract method with nobody because of abstract method does not have body
 
+}
+
+public class AbstractionRule1  {
+
+
+    public static void main(String[] args) {
+
+    }
 }

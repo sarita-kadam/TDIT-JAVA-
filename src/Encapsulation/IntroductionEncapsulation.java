@@ -19,7 +19,6 @@ class Car{
 
 }
 
-
 public class IntroductionEncapsulation {
 
     public static void main(String[] args) {

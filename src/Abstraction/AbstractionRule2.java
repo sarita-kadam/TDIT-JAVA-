@@ -1,6 +1,6 @@
 package Abstraction;
 
-//Rule2.If we define any abstract method in a class,than class must be an abstract class.
+//Rule2.If we define any abstract method in a class,then class must be an abstract class.
 
 public class AbstractionRule2 {
 

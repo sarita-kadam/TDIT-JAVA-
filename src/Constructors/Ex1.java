@@ -13,12 +13,7 @@ class Constructor1 {
         this.RollNumber =121;
         this.ID = 223421;
     }
-
-
-
-    }
-
-
+}
 public class Ex1 {
 
     public static void main(String[] args) {

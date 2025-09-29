@@ -5,7 +5,7 @@ public class AssinmentOperators {
 
         int a = 7;
 
-        System.out.println(a += 1);  // 8
+        System.out.println(a += 1);  //8
         System.out.println(a -= 2);  //6
         System.out.println(a *= 3);  //18
         System.out.println(a /= 4);  //4
