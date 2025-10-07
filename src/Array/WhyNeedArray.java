@@ -40,6 +40,16 @@ public class WhyNeedArray {
 //            };
 //        System.out.println(matrix[3][2]); // 4
 
+
+        int[] marks = new int[3];
+        marks[0] = 67;
+        marks[1] = 99;
+        marks[2] = 98;
+        System.out.println("math " + marks[0]);
+        System.out.println("english " + marks[1]);
+        System.out.println("history " + marks[2]);
+
+
     }
 }
 

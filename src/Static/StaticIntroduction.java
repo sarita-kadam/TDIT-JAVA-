@@ -7,33 +7,29 @@ public class StaticIntroduction {
 
     String name = "java";
 
-    int age = 10;  // non-static or instatnce variable
+    int age;  // non-static or instance variable
 
-    static int salary = 20000;  // static variable
+    static int salary = 10000;  // static variable
 
     void instancemathod(){
-       System.out.println("non-static mathod");
+        int age = 23;
+       System.out.println("age is: " + age);
    }
 
    static void staticmethod(){
-       System.out.println("static method");
+       System.out.println("salary is: " + salary);
     }
 
     public static void main(String[] args) {
 
         StaticIntroduction obj = new StaticIntroduction();  // instance method calling using create object
         obj.instancemathod();
-        System.out.println("instatnce method = " +obj.age);
-
-
-        StaticIntroduction obj1 = new StaticIntroduction();
-        obj.instancemathod();
-        System.out.println("instatnce method = " +obj1.salary);
+        //System.out.println("instance method = " +obj.age);
 
 
 
         StaticIntroduction.staticmethod(); // static method calling without create object but access using class name
-        System.out.println("static method = " +StaticIntroduction.salary);
+        //System.out.println("static method = " +StaticIntroduction.salary);
 
 
 
@@ -61,4 +57,8 @@ public class StaticIntroduction {
 // balance;
 // BankName;                    static   SBH(state bank of hedrabad) => SBI(state bank of india)
 // }
+
+
+
+
 

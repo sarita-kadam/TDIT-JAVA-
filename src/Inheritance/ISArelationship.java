@@ -7,9 +7,11 @@ package Inheritance;
 
 // subclass extends superclass
 
+// we can overload methods in diffrent class only in IS-a relationship
+
 class ParentClass {
 
-    void show(){
+    void show(int a){
         System.out.println("parent class");
     }
 
@@ -17,18 +19,17 @@ class ParentClass {
 
 public class ISArelationship extends ParentClass{
 
-    @Override
-    void show() {
+    void show(String name) {
         System.out.println("child class extends parent: IS-A Relationship");
     }
 
     public static void main(String[] args) {
 
-        ParentClass obj1 = new ParentClass();
-        obj1.show();
+//        ParentClass obj1 = new ParentClass();
+//        obj1.show();
 
         ISArelationship obj = new ISArelationship();
-        obj.show();
-
+        obj.show(10);
+        obj.show("Sarita");
     }
 }
