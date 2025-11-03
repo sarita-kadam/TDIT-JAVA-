@@ -1,6 +1,6 @@
 package Array;
 
-public class DecendingArray {
+public class DecendingAndAssendingArray {
 
     public static void main(String[] args) {
 

@@ -16,6 +16,7 @@ interface AAA{
 }
 
 interface BBB  {
+
     int add(int a,int b);
 }
 
@@ -36,6 +37,7 @@ public class  Interface implements AAA,BBB {
 
     @Override
     public void test() {
+        System.out.println("this is abstract method of interface");
     }
 
     @Override
@@ -47,7 +49,6 @@ public class  Interface implements AAA,BBB {
 
         Interface obj = new Interface();
         obj.test();
-        //obj.add(10,20);
         System.out.println(obj.add(10,20));
 
 

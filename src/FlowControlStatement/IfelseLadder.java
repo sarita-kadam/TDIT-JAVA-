@@ -4,7 +4,7 @@ public class IfelseLadder {
     public static void main(String[] args) {
 
 
-        int score = 75;
+        int score = 50;
 
         if (score >= 90)
         {

@@ -1,5 +1,6 @@
 package Polymorphism;
 /*The access level cannot be more restrictive than the parent class method’s access level.
+
 For example: if the super class method is declared public,
 then the over-ridding method in the subclass cannot be either private or default or protected*/
 

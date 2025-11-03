@@ -16,13 +16,14 @@ public class InnerClass {   // outer class
 
     int a = 10;            // instance variable
 
-   static void show(){           // instance method
+   static void show(){           // static method
         System.out.println("static method");
     }
 
     InnerClass(){          // constructor
         System.out.println("constructor:object created");
     }
+
     {
         System.out.println("initializer block call before constructor");
     }
@@ -37,11 +38,14 @@ public class InnerClass {   // outer class
 
     public static void main(String[] args) {
 
+        InnerClass.show();
+
         InnerClass obj = new InnerClass();
-        obj.show();
 
         InnerClass.Innerclasses obj1 = obj.new Innerclasses();  //Creating inner class object (not needs outer object)
         obj1.display();
+
+
     }
 }
 

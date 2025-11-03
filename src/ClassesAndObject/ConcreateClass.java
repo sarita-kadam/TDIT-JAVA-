@@ -2,7 +2,7 @@ package ClassesAndObject;
 
 // 1] Concrete Class
 
-//  Concrete Class whose can be created object whose  all method have body it's called cocreate method.
+//  Concrete Class whose can be created object who's  all method have body it's called cocreate method.
 //  Concrete class have both static and non-static members.
 // not allowed abstract method
 //  It can extend its superclass,abstract class,or implement an interface if it implements all their methods.

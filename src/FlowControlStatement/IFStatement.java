@@ -5,9 +5,10 @@ public class IFStatement {
     public static void main(String[] args) {
 
         int a = 10;
-        int b = 5;
+        int b = 55;
 
-        if (b > a) {
+        if (b > a)
+        {
             System.out.println("value of b is greter than a");
         }
 

@@ -20,6 +20,7 @@ public class Datatype {
 
 }
 
+
 // 1.Primitive Data Type (we are not create object of primitive data type)
 
 // byte

@@ -13,7 +13,9 @@ class B extends A  {
 }
 
 public class DowncastingEX {
+
     public static void main(String[] args) {
+
        A obj = new B();  // Child object → Parent reference
        obj.show();
 

@@ -13,7 +13,7 @@ public class EqualMethodVsOperators {
 //
 //        System.out.println(name == name1);
 //        System.out.println(name == name2);// == check memory address
-//        System.out.println(name.equals(name2)); // equals() check memory address
+//        System.out.println(name.equals(name2)); // equals() content check
 
         String s1 = new String("java");
 

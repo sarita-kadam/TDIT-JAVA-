@@ -31,3 +31,20 @@ public class ReplaceandRemoving {
 
     }
 }
+
+
+//length()
+//capacity()
+//append()
+//insert()
+//reverse()
+//delete()
+//deleteCharAt()
+//replace()
+//ensureCapacity()
+//charAt()
+//indexof()
+//lastindex()
+//substring()
+//subSequence()
+//tostring()

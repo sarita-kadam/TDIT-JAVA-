@@ -14,9 +14,9 @@ public class Upcasting extends Upcastingparent {
         Upcastingparent obj = new Upcasting();  // upcasting
         obj.show();
 
-       // Upcasting obj2 = (Upcasting) new Upcastingparent(); // Downcasting (downcasting take runtime error)
+       //Upcasting obj2 = (Upcasting) new Upcastingparent(); // Downcasting (downcasting take runtime error)
 
-        Upcastingparent obj2 = new Upcastingparent();
+        //Upcastingparent obj2 = new Upcastingparent();
 
     }
 }

@@ -1,9 +1,10 @@
 package Array;
 
 public class WhyNeedArray {
+
     public static void main(String[] args) {
 
-//        int[] a = new int[5]; //  syntax 1 : datatype[] refrencename = newdatatype [size]
+//        int[] a = new int[5]; //  syntax 1 : datatype[] reference name = new datatype [size]
 //        a [0] = 10;
 //        a [1] = 20;
 //        a [2] = 30;
@@ -13,7 +14,7 @@ public class WhyNeedArray {
 
 
 
-//         int[] arr = {2,4,9,8,12,56};           // datatype[] refrence name = {value}
+//         int[] arr = {2,4,9,8,12,56};           // datatype[] reference name = {value}
 //         System.out.println(arr.length);
 
 //        String[] B = {"java","python","HTML5"};  // 3
@@ -69,10 +70,10 @@ public class WhyNeedArray {
 
 // 1] Single-Dimensional Array
 
-// String[] name = {"ram","sita" 1};  // in array string are use for store multiple or diffrent type of element you can stored in array
-// System.out.println(names[1]);      // o/p = sita (beacase array is start from 0 in java & 1 element at index is "sita" which is printed.
+// String[] name = {"ram","sita" 1};  // in array string are use for store multiple or different type of element you can stored in array
+// System.out.println(names[1]);      // o/p = sita (because array is start from 0 in java & 1 element at index is "sita" which is printed.
 
-// 2] Multidimentional Array / Two- Dimentional Array
+// 2] Multidimensional Array / Two- Dimensional Array
 
 //          int[][] matrix = {
 //                         {1,2,3},

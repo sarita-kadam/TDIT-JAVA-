@@ -7,8 +7,7 @@ public class UnaryOperators {
 
     public static void main(String[] args) {
 
-         int a = 2;
-
+        int a = 2;
         System.out.println("post-increment = " + a++);   //Uses value first, then increments //3
         System.out.println(a);
 

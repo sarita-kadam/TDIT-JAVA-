@@ -43,13 +43,13 @@ public class Hierachical {
         obj.dummy(); // 3-child class
 
 
-        child1 obj1 = new child1();
-        obj1.show(); // parent class
-        obj1.test(); // 2-child class
-
-        Child2 obj2 = new Child2();
-        obj2.show(); // parent class
-        obj2.add();  //3-child class
+//        child1 obj1 = new child1();
+//        obj1.show(); // parent class
+//        obj1.test(); // 2-child class
+//
+//        Child2 obj2 = new Child2();
+//        obj2.show(); // parent class
+//        obj2.add();  //3-child class
 
     }
 
